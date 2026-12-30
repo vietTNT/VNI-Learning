@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- JMdict created: 2026-07-29 -->
+<JMdict>
+  <entry>
+    <ent_seq>1001</ent_seq>
+    <k_ele><keb>扱う</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>あつかう</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5u</pos><gloss>to handle</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>1002</ent_seq>
+    <k_ele><keb>注ぐ</keb></k_ele>
+    <r_ele><reb>つぐ</reb></r_ele>
+    <r_ele><reb>そそぐ</reb></r_ele>
+    <sense><pos>v5g</pos><gloss>to pour</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>1003</ent_seq>
+    <k_ele><keb>表</keb></k_ele>
+    <k_ele><keb>表す</keb></k_ele>
+    <r_ele><reb>おもて</reb><re_restr>表</re_restr></r_ele>
+    <r_ele><reb>あらわす</reb><re_restr>表す</re_restr></r_ele>
+    <sense><pos>n</pos><gloss>surface or to express</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>1004</ent_seq>
+    <k_ele><keb>仮名</keb></k_ele>
+    <r_ele><reb>かな</reb><re_nokanji /></r_ele>
+    <sense><pos>n</pos><gloss>kana</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2001</ent_seq>
+    <k_ele><keb>使う</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>つかう</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5u</pos><gloss>to use</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2002</ent_seq>
+    <k_ele><keb>学校</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>がっこう</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>n</pos><gloss>school</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2003</ent_seq>
+    <k_ele><keb>食べる</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>たべる</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v1</pos><gloss>to eat</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2004</ent_seq>
+    <k_ele><keb>勉強</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>べんきょう</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>n</pos><gloss>study</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2005</ent_seq>
+    <k_ele><keb>見る</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>みる</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v1</pos><gloss>to see</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2006</ent_seq>
+    <k_ele><keb>椅子</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>いす</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>n</pos><gloss>chair</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2007</ent_seq>
+    <k_ele><keb>性</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>せい</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>n</pos><gloss>nature</gloss><gloss>gender</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2008</ent_seq>
+    <k_ele><keb>生</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>せい</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>n</pos><gloss>life</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2009</ent_seq>
+    <k_ele><keb>姓</keb></k_ele>
+    <r_ele><reb>せい</reb></r_ele>
+    <sense><pos>n</pos><gloss>surname</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2010</ent_seq>
+    <k_ele><keb>制</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>せい</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>n</pos><gloss>system</gloss><gloss>control</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>2011</ent_seq>
+    <k_ele><keb>十分</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <k_ele><keb>充分</keb></k_ele>
+    <r_ele><reb>じゅうぶん</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>adj-na</pos><gloss>enough</gloss><gloss>sufficient</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>3001</ent_seq>
+    <k_ele><keb>古語</keb></k_ele>
+    <r_ele><reb>こご</reb></r_ele>
+    <sense><pos>n</pos><misc>arch</misc><gloss>archaic word</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>3002</ent_seq>
+    <k_ele><keb>稀語</keb></k_ele>
+    <r_ele><reb>きご</reb></r_ele>
+    <sense><pos>n</pos><misc>rare</misc><gloss>rare word</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>3003</ent_seq>
+    <k_ele><keb>山田</keb></k_ele>
+    <r_ele><reb>やまだ</reb></r_ele>
+    <sense><pos>n</pos><misc>surname</misc><gloss>Yamada</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>3004</ent_seq>
+    <k_ele><keb>方言</keb></k_ele>
+    <r_ele><reb>ほうげん</reb></r_ele>
+    <sense><pos>n</pos><dial>ksb</dial><gloss>dialectal form</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4001</ent_seq>
+    <k_ele><keb>吐く</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>はく</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5k</pos><gloss>to vomit</gloss><gloss>to breathe out</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4002</ent_seq>
+    <k_ele><keb>掃く</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>はく</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5k</pos><gloss>to sweep</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4003</ent_seq>
+    <k_ele><keb>履く</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>はく</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5k</pos><gloss>to wear on the lower body</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4004</ent_seq>
+    <k_ele><keb>穿く</keb></k_ele>
+    <r_ele><reb>はく</reb></r_ele>
+    <sense><pos>v5k</pos><gloss>to put on trousers</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4005</ent_seq>
+    <k_ele><keb>泣く</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>なく</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5k</pos><gloss>to cry</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4006</ent_seq>
+    <k_ele><keb>焼く</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>やく</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5k</pos><gloss>to bake</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4007</ent_seq>
+    <k_ele><keb>解く</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>とく</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5k</pos><gloss>to solve</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4008</ent_seq>
+    <k_ele><keb>診る</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>みる</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v1</pos><gloss>to examine medically</gloss></sense>
+  </entry>
+  <entry>
+    <ent_seq>4009</ent_seq>
+    <k_ele><keb>放る</keb><ke_pri>ichi1</ke_pri></k_ele>
+    <r_ele><reb>ほうる</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>v5r</pos><gloss>to throw</gloss></sense>
+  </entry>
+</JMdict>

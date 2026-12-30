@@ -1,0 +1,2 @@
+-r requirements-base.txt
+boto3==1.45.10

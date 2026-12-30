@@ -1,0 +1,47 @@
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+node_modules/
+dist/
+Frontend/coverage/
+*.log
+
+# Local AI model artifacts (Ollama stores models outside this repository)
+*.gguf
+*.safetensors
+.ollama/
+models/
+
+# Generated Django production assets
+Backend/staticfiles/
+Backend/media/
+Backend/private_media/
+Backend/data/backups/
+Backend/audit_artifacts/
+backend-*.zip
+
+# Large licensed dictionary snapshots are downloaded locally and checksummed.
+Backend/data/lexicon/
+
+# Local database migration snapshots and manifests
+Backend/data/migration_backups/
+
+# Local Cloud Build upload bundle
+vni-backend-cloudbuild*.zip
+vni-frontend-cloudflare-preview.zip
+
+# Local tooling, database exports and credentials
+Backend/.tools/
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+*.pem
+*.key

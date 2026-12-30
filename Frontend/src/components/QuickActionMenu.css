@@ -1,0 +1,41 @@
+.quick-action-trigger,
+.quick-action-item {
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.quick-action-trigger {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.quick-action-item {
+  transition:
+    opacity 220ms ease,
+    transform 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.quick-action-menu.is-open .quick-action-trigger {
+  transform: rotate(45deg);
+}
+
+/* The URL-backed view mode is owned by this menu and only affects library cards. */
+.app-frame:has(.quick-action-menu[data-library-view="books"])
+  .book-standalone-card {
+  display: none;
+}
+
+.app-frame:has(.quick-action-menu[data-library-view="flashcards"])
+  .book-card:not(.book-standalone-card) {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quick-action-trigger,
+  .quick-action-item,
+  .quick-action-lines {
+    transition-duration: 0.01ms;
+  }
+}

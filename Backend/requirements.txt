@@ -1,0 +1,5 @@
+-r requirements-base.txt
+mysqlclient==2.2.8
+django-storages[google]==1.14.6
+google-cloud-storage==3.13.1
+waitress==3.0.2

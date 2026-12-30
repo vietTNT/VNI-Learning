@@ -1,0 +1,150 @@
+.create-book-page {
+  min-height: calc(100vh - 4.5rem);
+  padding: 1.25rem 1rem calc(7rem + env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, #fff9fb 0%, #f8fbff 100%);
+}
+
+.create-book-shell { width: min(100%, 62rem); margin: 0 auto; }
+.create-book-sr-only { position: absolute; height: 1px; width: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.create-book-header { display: grid; grid-template-columns: auto 1fr; align-items: start; gap: .8rem; margin-bottom: 1.25rem; }
+.create-book-header-back { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; border: 1px solid #e4d8e5; border-radius: .85rem; background: #fff; padding: .6rem .85rem; color: #6d4c78; font-weight: 800; }
+.create-book-header-back:hover { border-color: #d69bc1; color: #9d477b; }
+.create-book-header-copy h1 { margin: 0; color: #402348; font-size: clamp(1.65rem, 4vw, 2.35rem); font-weight: 900; letter-spacing: -.03em; }
+.create-book-header-copy p { margin: .35rem 0 0; color: #75657a; font-size: .95rem; }
+
+.create-book-progress { margin-bottom: 1rem; }
+.create-book-progress-mobile { display: block; margin-bottom: .45rem; color: #9d477b; font-size: .8rem; font-weight: 900; }
+.create-book-progress-track { display: grid; grid-template-columns: repeat(4, 1fr); gap: .35rem; }
+.create-book-progress-item { display: flex; min-width: 0; align-items: center; gap: .4rem; color: #a99daa; font-size: .76rem; font-weight: 800; }
+.create-book-progress-item::after { content: ""; flex: 1; height: 2px; background: #eadfe9; }
+.create-book-progress-item:last-child::after { display: none; }
+.create-book-progress-item.is-current, .create-book-progress-item.is-complete { color: #9d477b; }
+.create-book-progress-item.is-complete::after { background: #dda2c3; }
+.create-book-progress-dot { display: inline-flex; flex: 0 0 auto; height: 1.8rem; width: 1.8rem; align-items: center; justify-content: center; border-radius: 999px; background: #eadfe9; }
+.is-current .create-book-progress-dot, .is-complete .create-book-progress-dot { background: #b9659c; color: #fff; }
+.create-book-progress-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.create-book-step { border: 1px solid #eadfea; border-radius: 1.25rem; background: rgb(255 255 255 / .96); padding: clamp(1rem, 3vw, 1.75rem); box-shadow: 0 18px 45px rgb(125 74 125 / .08); }
+.create-book-step-heading { display: flex; align-items: flex-start; gap: .75rem; margin-bottom: 1.4rem; }
+.create-book-step-number { display: inline-flex; flex: 0 0 auto; height: 2.25rem; width: 2.25rem; align-items: center; justify-content: center; border-radius: .8rem; background: #f6dced; color: #9d477b; font-weight: 900; }
+.create-book-step-kicker { margin: 0 0 .15rem; color: #b9659c; font-size: .75rem; font-weight: 900; }
+.create-book-step h2 { margin: 0; color: #33203b; font-size: 1.3rem; font-weight: 900; }
+.create-book-step-heading p:last-child { margin: .3rem 0 0; color: #75657a; font-size: .92rem; }
+.create-book-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.create-book-field { display: flex; flex-direction: column; gap: .4rem; min-width: 0; color: #44354a; font-size: .9rem; font-weight: 800; }
+.create-book-field-wide { grid-column: 1 / -1; }
+.create-book-field em { color: #a99daa; font-size: .78rem; font-style: normal; font-weight: 600; }
+.create-book-field b, .create-book-level-field b { color: #b42318; }
+.create-book-field input, .create-book-field textarea { width: 100%; border: 1px solid #d7cbd9; border-radius: .8rem; background: #fff; padding: .78rem .85rem; color: #271d2c; font: inherit; font-weight: 600; outline: none; }
+.create-book-field textarea { resize: vertical; }
+.create-book-field input:focus, .create-book-field textarea:focus, .create-book-level-chip:focus-visible, .create-book-actions button:focus-visible, .create-book-cover-tabs button:focus-visible, .create-book-cover-option:focus-visible, .create-book-upload:focus-within, .create-book-upload-file button:focus-visible { border-color: #b9659c; box-shadow: 0 0 0 3px rgb(185 101 156 / .2); outline: none; }
+.create-book-field [aria-invalid="true"] { border-color: #b42318; }
+.create-book-error { color: #b42318; font-weight: 700; }
+.create-book-hint { color: #88798b; font-size: .75rem; font-weight: 600; text-align: right; }
+.create-book-level-field { margin: 0; border: 0; padding: 0; }
+.create-book-level-field legend { padding: 0; }
+.create-book-level-list { display: flex; gap: .55rem; overflow-x: auto; padding: .2rem .1rem .45rem; scrollbar-width: thin; }
+.create-book-level-chip { display: inline-flex; flex: 0 0 auto; align-items: center; gap: .4rem; min-height: 2.75rem; border: 1px solid #dfd0df; border-radius: 999px; background: #fff; padding: .65rem .9rem; color: #634f68; font: inherit; font-weight: 850; white-space: nowrap; }
+.create-book-level-chip.is-selected { border-color: #b9659c; background: #f8e4f1; color: #8e3e70; box-shadow: 0 4px 12px rgb(185 101 156 / .16); }
+
+.create-book-actions { position: sticky; bottom: 0; z-index: 10; display: flex; align-items: center; gap: .65rem; margin-top: 1rem; border-top: 1px solid rgb(234 223 233 / .9); background: rgb(255 249 251 / .94); padding: .75rem 0 calc(.75rem + env(safe-area-inset-bottom)); backdrop-filter: blur(12px); }
+.create-book-actions button { min-height: 2.9rem; border-radius: .85rem; padding: .7rem 1.1rem; font-weight: 900; }
+.create-book-cancel { border: 1px solid #e4d8e5; background: #fff; color: #634f68; }
+.create-book-next { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; margin-left: auto; background: #a8528a; color: #fff; box-shadow: 0 8px 18px rgb(168 82 138 / .22); }
+.create-book-next:disabled { cursor: not-allowed; opacity: .48; }
+.create-book-actions .create-book-error { max-width: 50%; margin: 0 auto; text-align: center; }
+
+.create-book-placeholder, .create-book-state { min-height: 10rem; display: grid; place-items: center; color: #75657a; text-align: center; }
+.create-book-cover-layout { display: grid; grid-template-columns: minmax(11rem, 14rem) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.create-book-cover-preview { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border: 1px solid #eadfea; border-radius: 1.1rem; background: #fbf7fc; box-shadow: 0 14px 28px rgb(83 47 91 / .13); color: #a99daa; }
+.create-book-cover-preview > .create-book-cover-artwork, .create-book-cover-preview > .create-book-cover-fallback { position: absolute; inset: 0; }
+.create-book-cover-preview-copy { position: absolute; inset: auto 0 0; z-index: 2; display: grid; gap: .45rem; min-width: 0; background: linear-gradient(180deg, transparent, rgb(42 21 48 / .92) 42%); padding: 3.5rem .85rem .85rem; color: #fff; }
+.create-book-cover-preview-copy strong { display: -webkit-box; overflow: hidden; font-size: 1rem; line-height: 1.25; overflow-wrap: anywhere; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.create-book-cover-preview-copy span { justify-self: start; border: 1px solid rgb(255 255 255 / .55); border-radius: 999px; background: rgb(255 255 255 / .18); padding: .2rem .55rem; font-size: .72rem; font-weight: 900; }
+.create-book-cover-choices { display: grid; min-width: 0; gap: .9rem; }
+.create-book-cover-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; border-radius: .95rem; background: #f6edf4; padding: .3rem; }
+.create-book-cover-tabs button { min-height: 2.75rem; border: 1px solid transparent; border-radius: .75rem; background: transparent; padding: .55rem .7rem; color: #75657a; font: inherit; font-size: .85rem; font-weight: 900; }
+.create-book-cover-tabs button[aria-selected="true"] { border-color: #e1bfd5; background: #fff; color: #963e73; box-shadow: 0 5px 15px rgb(111 58 96 / .1); }
+.create-book-cover-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.create-book-cover-option { position: relative; display: grid; min-width: 0; overflow: hidden; border: 1px solid #eadfea; border-radius: .9rem; background: #fff; padding: .35rem; color: #44354a; text-align: left; font: inherit; font-weight: 800; }
+.create-book-cover-option .create-book-cover-artwork, .create-book-cover-option .create-book-cover-fallback { aspect-ratio: 4 / 3; border-radius: .65rem; }
+.create-book-cover-option-label { display: -webkit-box; min-height: 2.45rem; overflow: hidden; padding: .55rem .35rem .25rem; font-size: .78rem; line-height: 1.25; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.create-book-cover-option.is-selected { border-color: #b9659c; background: #fff7fb; box-shadow: 0 0 0 3px rgb(185 101 156 / .15); color: #8e3e70; }
+.create-book-cover-selected { display: inline-flex; align-items: center; gap: .3rem; margin: .1rem .35rem .35rem; color: #8e3e70; font-size: .7rem; font-weight: 900; }
+.create-book-cover-artwork { position: relative; display: block; min-height: 0; overflow: hidden; background: #f5edf4; }
+.create-book-cover-artwork img { display: block; height: 100%; width: 100%; object-fit: cover; }
+.create-book-cover-image-skeleton, .create-book-cover-card-skeleton { background: linear-gradient(100deg, #f1e8ef 20%, #fff7fc 45%, #f1e8ef 70%); background-size: 220% 100%; animation: create-book-shimmer 1.4s ease-in-out infinite; }
+.create-book-cover-image-skeleton { position: absolute; inset: 0; z-index: 1; }
+.create-book-cover-card-skeleton { aspect-ratio: 4 / 3; border: 1px solid #eadfea; border-radius: .9rem; }
+.create-book-cover-fallback { display: grid; place-content: center; gap: .35rem; overflow: hidden; background: radial-gradient(circle at 50% 20%, #fff 0 12%, transparent 13%), linear-gradient(145deg, #f8dceb, #e8e6fb); padding: .5rem; color: #8e3e70; text-align: center; }
+.create-book-cover-fallback > span { font-size: 1.7rem; }
+.create-book-cover-fallback small { font-size: .68rem; font-weight: 900; }
+.create-book-cover-notice, .create-book-cover-reselect { margin: 0 0 .75rem; border-radius: .8rem; background: #fff7e7; padding: .7rem .8rem; color: #785b22; font-size: .8rem; font-weight: 700; }
+.create-book-cover-reselect { border: 1px solid #efcf91; }
+.create-book-upload { position: relative; display: grid; min-height: 8.5rem; place-content: center; gap: .35rem; border: 1px dashed #c77fae; border-radius: .95rem; background: #fff6fb; padding: 1rem; color: #9d477b; text-align: center; font-weight: 900; cursor: pointer; }
+.create-book-upload > svg { justify-self: center; font-size: 1.6rem; }
+.create-book-upload small { color: #75657a; font-size: .75rem; font-weight: 600; }
+.create-book-upload input { position: absolute; height: 1px; width: 1px; overflow: hidden; opacity: 0; }
+.create-book-upload.is-selected { border-style: solid; background: #f8e4f1; }
+.create-book-upload-hint { margin: .55rem 0 0; color: #88798b; font-size: .75rem; }
+.create-book-upload-file { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .55rem; margin-top: .75rem; border: 1px solid #eadfea; border-radius: .8rem; background: #fff; padding: .65rem; color: #634f68; }
+.create-book-upload-file > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.create-book-upload-file button { display: inline-flex; min-height: 2.75rem; align-items: center; gap: .35rem; border: 1px solid #e5c7d9; border-radius: .7rem; background: #fff7fb; padding: .45rem .65rem; color: #9d477b; font-weight: 900; }
+
+@keyframes create-book-shimmer { to { background-position-x: -220%; } }
+.create-book-deck-summary { display: flex; align-items: center; gap: .45rem; margin-bottom: .8rem; border-radius: .8rem; background: #fff3fa; padding: .7rem .85rem; color: #9d477b; font-size: .9rem; }
+.create-book-deck-list { display: grid; gap: .55rem; max-height: 25rem; overflow-y: auto; padding: .15rem; }
+.create-book-load-more { display: block; width: 100%; margin-top: .7rem; border: 1px solid #d69bc1; border-radius: .8rem; background: #fff3fa; padding: .7rem .85rem; color: #9d477b; font: inherit; font-weight: 850; }
+.create-book-load-more:disabled { cursor: wait; opacity: .65; }
+.create-book-deck-option { display: grid; grid-template-columns: 1.6rem 1fr auto; align-items: center; gap: .7rem; width: 100%; border: 1px solid #eadfea; border-radius: .85rem; background: #fff; padding: .75rem; color: #44354a; text-align: left; }
+.create-book-deck-option:hover, .create-book-deck-option.is-selected { border-color: #d69bc1; background: #fff3fa; }
+.create-book-deck-check { display: grid; height: 1.35rem; width: 1.35rem; place-items: center; border: 1px solid #d7cbd9; border-radius: .4rem; color: #fff; }
+.is-selected .create-book-deck-check { border-color: #b9659c; background: #b9659c; }
+.create-book-deck-copy { display: grid; gap: .2rem; min-width: 0; }
+.create-book-deck-copy strong { overflow: hidden; color: #33203b; text-overflow: ellipsis; white-space: nowrap; }
+.create-book-deck-copy small { color: #75657a; font-size: .75rem; font-weight: 600; }
+.create-book-deck-position { color: #9d477b; font-size: .8rem; font-weight: 900; }
+.create-book-review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+.create-book-review-card { display: grid; grid-template-columns: auto 1fr; gap: .2rem .5rem; align-items: center; border: 1px solid #eadfea; border-radius: .85rem; padding: .8rem; color: #9d477b; }
+.create-book-review-card span { color: #75657a; font-size: .75rem; font-weight: 700; }
+.create-book-review-card strong { grid-column: 1 / -1; overflow: hidden; color: #33203b; text-overflow: ellipsis; white-space: nowrap; }
+.create-book-review-decks { margin-top: 1rem; border-top: 1px solid #eadfea; padding-top: 1rem; }
+.create-book-review-decks h3 { margin: 0 0 .5rem; color: #44354a; font-size: .95rem; }
+.create-book-review-decks ol { display: grid; gap: .4rem; margin: 0; padding-left: 1.4rem; color: #634f68; }
+
+@media (max-width: 600px) {
+  .create-book-page { padding-inline: .75rem; }
+  .create-book-header { grid-template-columns: auto 1fr; }
+  .create-book-header-back span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .create-book-progress-item { flex-direction: column; gap: .25rem; font-size: .68rem; text-align: center; }
+  .create-book-progress-item::after { display: none; }
+  .create-book-progress-label { max-width: 5.5rem; }
+  .create-book-form-grid { grid-template-columns: 1fr; }
+  .create-book-field-wide { grid-column: auto; }
+  .create-book-cover-layout { grid-template-columns: 1fr; }
+  .create-book-cover-preview { width: min(100%, 13rem); margin: 0 auto; }
+  .create-book-review-grid { grid-template-columns: 1fr; }
+  .create-book-actions { margin-inline: -.75rem; padding-inline: .75rem; }
+  .create-book-actions .create-book-error { order: 3; flex-basis: 100%; max-width: 100%; }
+}
+
+@media (min-width: 410px) and (max-width: 600px) {
+  .create-book-cover-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 760px) {
+  .create-book-cover-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1100px) {
+  .create-book-cover-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 380px) {
+  .create-book-progress-label { display: none; }
+  .create-book-actions button { flex: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .create-book-cover-image-skeleton, .create-book-cover-card-skeleton { animation: none; }
+}

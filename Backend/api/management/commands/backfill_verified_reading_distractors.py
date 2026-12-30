@@ -1,0 +1,1 @@
+from api.management.commands.precompute_reading_distractors import Command
